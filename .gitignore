@@ -1,0 +1,7 @@
+using System_.cs
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
